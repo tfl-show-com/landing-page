@@ -1,0 +1,198 @@
+{
+  "meta": {
+    "title": "TFL.show — The Fans Legend",
+    "description": "Join the hottest model contest of 2026. Free 7-day access. Vote, compete, unlock exclusive content."
+  },
+  "nav": {
+    "knowMore": "Know more"
+  },
+  "hero": {
+    "badge": "Live event · November 2026",
+    "headline": "THE HOTTEST EVENT<br>OF THE YEAR",
+    "subtitle": "Become the judge of the hottest event of the year.<br>Vote. Support. Enjoy. Decide who is the next queen."
+  },
+  "countdown": {
+    "label": "Event starts in",
+    "days": "days",
+    "hours": "hours",
+    "min": "min",
+    "sec": "sec"
+  },
+  "howItWorks": {
+    "eyebrow": "Process",
+    "title": "How Does TFL Work?",
+    "desc": "5 steps to live the complete experience of the hottest contest",
+    "steps": [
+      {
+        "title": "Discover",
+        "desc": "Enjoy 5 videos from each model (30 total) during the 7-day free access"
+      },
+      {
+        "title": "Choose",
+        "desc": "Interact and choose your favorite model among the 6 contestants"
+      },
+      {
+        "title": "Vote",
+        "desc": "Vote for her and help her rise in the fans ranking — you'll earn her appreciation"
+      },
+      {
+        "title": "Unlock",
+        "desc": "Access more exclusive content, buy votes and make decisions in the contest"
+      },
+      {
+        "title": "Compete",
+        "desc": "Be part of the live competition across 4 weeks of challenges"
+      }
+    ]
+  },
+  "learnMore": {
+    "eyebrow": "Learn More",
+    "title": "Questions about TFL.show?",
+    "desc": "Drop your WhatsApp and our AI assistant answers you in minutes.",
+    "formFine": "18+ only · One-time contact, no spam",
+    "socialProof": "<strong>12,847 fans</strong> already registered"
+  },
+  "packages": {
+    "eyebrow": "Memberships",
+    "title": "Choose Your Package",
+    "desc": "One-time payment. No recurring charges. No surprises.",
+    "freeBadge": "7-DAY FREE ACCESS",
+    "freeBadgeSub": "Meet the 6 models, watch free content and pick your package",
+    "tier": "Package",
+    "discount": "⚡ 33% OFF · 7 DAYS ONLY",
+    "discount34": "⚡ 34% OFF · 7 DAYS ONLY",
+    "priceSub": "USD · TAX INCLUDED",
+    "mostPopular": "⚡ MOST POPULAR",
+    "items": [
+      {
+        "features": [
+          "Access to 600 minutes of contest streaming",
+          "Participation in contest votes"
+        ],
+        "button": "GET LAST →"
+      },
+      {
+        "features": [
+          "60 exclusive model contents",
+          "Package of 25 votes included",
+          "Access to 600 minutes of contest streaming"
+        ],
+        "button": "GET TITAN →"
+      },
+      {
+        "features": [
+          "120 exclusive model contents",
+          "Package of 50 votes included",
+          "Access to 600 minutes of contest streaming"
+        ],
+        "button": "GET FOUNDER →"
+      },
+      {
+        "features": [
+          "210 exclusive model contents",
+          "Package of 100 votes included",
+          "20% discount on additional vote purchases",
+          "Exclusive LEGEND badge on profile to chat with models",
+          "Access to 600 minutes of contest streaming",
+          "Priority platform vote with +2 value per vote"
+        ],
+        "button": "⚡ GET LEGEND"
+      }
+    ]
+  },
+  "phases": {
+    "eyebrow": "Competition",
+    "title": "Contest Phases",
+    "desc": "A structured event in progressive phases where you decide the fate of the models",
+    "items": [
+      {
+        "tag": "Phase 01",
+        "title": "Discovery",
+        "dates": "🗓 October 1 — 15",
+        "desc": "Meet the models during the discovery period. Chat with them, watch free content and decide who to support."
+      },
+      {
+        "tag": "Phase 02",
+        "title": "Choose your Model",
+        "dates": "🗓 October 15 — 30",
+        "desc": "Select your favorite contestant. Votes count toward the general ranking. Make strategic decisions to climb positions."
+      },
+      {
+        "tag": "Phase 03",
+        "title": "Weekly Competition",
+        "dates": "🗓 November 1 — 30",
+        "desc": "The 6 models compete in weekly challenges. You and the jury choose the winner of each challenge based on performance."
+      }
+    ]
+  },
+  "challenges": {
+    "eyebrow": "Challenges",
+    "title": "Contest Challenges",
+    "items": [
+      {
+        "week": "September · Week 1",
+        "name": "Bondage",
+        "desc": "Watch your favorite model captivated by the eroticism of winning your votes. A competition of sensuality and power."
+      },
+      {
+        "week": "September · Week 2",
+        "name": "Cosplay",
+        "desc": "User fantasies come to life in sexy costumes worn by our models."
+      },
+      {
+        "week": "September · Week 3",
+        "name": "Audience's Choice",
+        "desc": "You decide: foot fetish, oils or striptease. The most voted challenge on Monday is performed."
+      },
+      {
+        "week": "September · Week 4",
+        "name": "Final Eliminations",
+        "desc": "Quarterfinals, Semifinal and Grand Final. Free choice. The best one is crowned LEGEND."
+      }
+    ]
+  },
+  "models": {
+    "eyebrow": "The Cast",
+    "title": "6 Models. One Unforgettable Month.",
+    "desc": "All models will perform via streaming for 7 minutes each, in a weekly 1-hour show.",
+    "ig": "IG →"
+  },
+  "cta": {
+    "title": "Don't watch from the outside. <span style=\"color:var(--cyan);\">Get in.</span>",
+    "desc": "Questions about packages or the event? We reply on WhatsApp.",
+    "button": "Know more →"
+  },
+  "footer": {
+    "terms": "Terms",
+    "privacy": "Privacy",
+    "compliance": "18 U.S.C. 2257",
+    "platform": "Platform"
+  },
+  "payment": {
+    "secureTag": "SECURE PAYMENT",
+    "title": "Complete Your Order",
+    "selectedPackage": "SELECTED PACKAGE",
+    "packagePrefix": "PACKAGE",
+    "processedBy": "PROCESSED BY CCBILL",
+    "processorDesc": "Leading processor for adult content platforms · 256-bit SSL",
+    "accepts": "Accepts:",
+    "cardNumber": "Card Number",
+    "cardNumberPlaceholder": "0000  0000  0000  0000",
+    "expiration": "Expiration",
+    "expirationPlaceholder": "MM / YY",
+    "cvv": "CVV",
+    "cardholderName": "Cardholder Name",
+    "cardholderPlaceholder": "As it appears on the card",
+    "email": "Email",
+    "emailPlaceholder": "your@email.com",
+    "total": "Total",
+    "payNow": "🔒 Pay Now",
+    "sslNote": "SECURE PAYMENT · SSL ENCRYPTION · CCBILL CERTIFIED",
+    "processing": "PROCESSING PAYMENT...",
+    "doNotClose": "Do not close this window",
+    "successTitle": "PAYMENT SUCCESSFUL!",
+    "successSub": "Your access has been activated.<br>Check your email for details.",
+    "goToPlatform": "Go to Platform →",
+    "usd": "USD"
+  }
+}
